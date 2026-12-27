@@ -3,8 +3,17 @@
 本目录只新增独立分析，不导入旧训练/预测/回退程序，不加载模型，不重新生成旧预测。
 论文v7及原数据、配置、权重、预测和结果保持原样。
 
-当前状态：已完成功能自检；本机与Git仓库均缺少第14轮外置逐起点证据，实测分析尚未运行。
-没有生成结果CSV、图或结论。本目录不能视为已经完成的期末拓展报告。
+当前状态：已读取24项封存证据完成真实分析，并通过独立复算。新增CSV、图和核验记录位于`results/`。
+功能自检中的合成数据未用于实验结果，原v7和历史实验保持原样。
+
+## 主要结果
+
+- 决策期分歧q75：4周1.881947点，12周2.151092点；测试期高分歧为49/120与48/112起点。
+- 原选模型4周高/低分歧MSE为0.086136/0.103365，总体方向不支持“高分歧即高风险”；12周为0.676426/0.404815。
+- 4周在平稳、大变化两组内高分歧MSE均略高于低分歧，但与总体方向不同，应结合大变化占比24.49%/35.21%解释样本组成。
+- 固定保留50%时，两任务原选模型的分歧排序均不及前13周波动排序；12周有局部信号，但不是稳定优胜者。
+- 文本融合在两任务大变化组均降低MSE、MAE，在平稳组均提高两种误差；这不是可提前使用的真实变化门控。
+- 仅12起点、15起点的交叉组已标注。当前不建议据此上线统一人工复核提示；没有修改仪表盘。
 
 ## 输入与身份
 
@@ -15,15 +24,23 @@
 `selection_predictions.npz` 必须是封存的全选择期预测，脚本只使用其中decision行设置阈值。
 网页demo仅有第1步，不能替代完整H步冻结预测。
 
+主控已将原证据24项ZIP上传至固定提交
+`65a9a6405556637d8b57f2c34c26daaf9d46bcf7`：
+[下载证据包](https://github.com/duzisezodebe47-maker/SafeFAME-TS/blob/65a9a6405556637d8b57f2c34c26daaf9d46bcf7/extensions/final_disagreement/evidence/SafeFAME-TS_期末拓展_原始证据24项.zip)。
+ZIP的SHA-256为`63da51c0fa6edd6a8e0864249fb53decb699620305bac6fc833c4b50c0044879`。
+下载后解压到全新目录，不与旧证据目录合并。本人分支不重复提交该ZIP或其中原始文件。
+
 ## 运行
 
-分析使用Python 3.12和NumPy；绘图另需Matplotlib。使用已有兼容环境即可，不必安装训练依赖。
+分析使用Python 3.12和NumPy；绘图另需Matplotlib，生成Word另需python-docx。使用已有兼容环境即可，不必安装训练依赖。
 以下命令在仓库根运行，参数中的路径由使用者提供，不在程序中硬编码：
 
 ```powershell
 py -3.12 -B extensions/final_disagreement/self_check.py
 py -3.12 -B extensions/final_disagreement/analyze.py --data-root <第14轮证据根目录> --out extensions/final_disagreement/results
 py -3.12 -B extensions/final_disagreement/plot_results.py --results extensions/final_disagreement/results
+py -3.12 -B extensions/final_disagreement/verify_results.py --data-root <第14轮证据根目录> --results extensions/final_disagreement/results
+py -3.12 -B extensions/final_disagreement/build_report.py --results extensions/final_disagreement/results --output <新的Word文书路径.docx> --commit <当前代码提交号>
 ```
 
 输出目录必须位于本拓展目录内且尚不存在；复跑请指定新的 `--out`，避免替换已有新增结果。
@@ -51,6 +68,10 @@ py -3.12 -B extensions/final_disagreement/plot_results.py --results extensions/f
 `retention.csv`：两模型、两任务、三个参照的风险—保留率结果。
 `audit.json`：原输入哈希、软件版本和检查范围。
 `retention.png`、`cross_groups.png`：仅读新增CSV制图。
+`verification.json`：使用两两差方差恒等式独立核对分歧、阈值、全部逐起点误差、36行分组和120行保留率，确认输入哈希未变。
+
+本次环境：分析Python 3.12.10、NumPy 2.5.3；制图Python 3.12.10、Matplotlib 3.10.6；文书Python 3.12.14、python-docx 1.2.0。
+制图和文书读取已生成的CSV，不重新调用旧模型。图中随机带仅为蒙特卡洛参照分位。
 
 分析核验原始数组origin_index、日期、窗口步数、完整目标同段、训练期标准化、Last恒等性、来源登记哈希、v7全测试期指标，以及高低组加权汇总。
 `self_check.py` 的合成数组只验证功能，不能作为实验结果。

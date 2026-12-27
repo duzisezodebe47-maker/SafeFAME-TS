@@ -1,0 +1,3 @@
+﻿horizon,decision_origins,quantile,method,threshold_dsci,high_rule,ddof
+4,69,0.75,linear,1.8819465755191702,score >= threshold,0
+12,61,0.75,linear,2.1510920989529008,score >= threshold,0
