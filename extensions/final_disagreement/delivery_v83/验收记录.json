@@ -1,0 +1,64 @@
+{
+  "report_version": "v8.3",
+  "original_report_version": "v8.2",
+  "report_sha256": "376b5e0fc1bacb036bb870c8e79916db156ccc9b8d5f4b1fd2e58e80330efdea",
+  "report_pages_word": 45,
+  "report_checked_numeric_values": 178,
+  "report_checked_tables": [
+    "6-1",
+    "6-5",
+    "6-6",
+    "6-7",
+    "6-8",
+    "E-1",
+    "E-2",
+    "E-3",
+    "E-4",
+    "E-5"
+  ],
+  "word_page_images_reviewed": 45,
+  "font_compatibility_fix_pixel_changes": 0,
+  "wps_opened": true,
+  "wps_page_count_observed": 45,
+  "wps_full_page_review_completed": false,
+  "personal_reflections": "Drafted from documented roles and observed results; member confirmation has not been recorded.",
+  "original_inputs_and_results_modified": false,
+  "training_rerun": false,
+  "base_archive": {
+    "commit": "92369c128da19fcfa502f5c0df6627779ef1f512",
+    "path": "paper/final/SafeFAME-TS_v7_提交配套材料.zip",
+    "bytes": 21514336,
+    "sha256": "0deb7d4d3f9ec9cbe6e03f764d095e717d6796f18aeb38ae7dae0dd51dc82b24",
+    "files": 2055,
+    "verified_manifest_entries": 2054
+  },
+  "core_frozen_metrics": {
+    "status": "PASS_FROZEN_METRICS",
+    "checks": 60,
+    "maximum_difference": 2.220446049250313e-16
+  },
+  "portable_ridge": {
+    "status": "PASS_PORTABLE_RIDGE_INFERENCE",
+    "cases": 120,
+    "forecast_values": 480,
+    "maximum_difference_z": 4.440892098500626e-16,
+    "invalid_cases_rejected": 8
+  },
+  "synthetic_gate": {
+    "status": "PASS_EXISTING_SYNTHETIC_GATE_TESTS",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0
+  },
+  "extension": {
+    "code_commit": "084922791fb53ab60a8cadc2bdb835e1a53b001d",
+    "status": "PASS_INDEPENDENT_RECOMPUTATION",
+    "pinned_inputs": 24,
+    "test_origins": 232,
+    "group_rows": 36,
+    "retention_rows": 120,
+    "original_inputs_unchanged": true
+  },
+  "supplement_sha256": "a591cd687a12933fe994cec4479756b2e7a7eb4c8b347c08d2a9771836e284d9",
+  "scope": "Numerical consistency and document revision checks; not fresh-environment training, all historical model replay, prospective validation, calibrated uncertainty or real human intervention."
+}
