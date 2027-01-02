@@ -4,7 +4,7 @@ SafeFAME-TS 研究文本信息在严格时点约束下能否为时间序列预�
 
 ## 当前报告交付
 
-`SHY` 是课程设计报告的统一交付分支。当前正式报告为 [`paper/final/SafeFAME-TS_课程设计论文_v8.4_提交完善版.docx`](paper/final/SafeFAME-TS_课程设计论文_v8.4_提交完善版.docx)，完整入口、报告结论口径、固定实验来源与复核材料见 [`FINAL_SUBMISSION_V84.md`](FINAL_SUBMISSION_V84.md)。报告保留 v7 正文与附录 A—D，增补附录 E“后期拓展”；前期分工原样保留，新增一张按三个工作包均衡拆分的后期拓展分工表。
+`SHY` 是课程设计报告的统一交付分支。当前正式报告为 [`paper/final/SafeFAME-TS_课程设计论文_v8.4_提交完善版.docx`](paper/final/SafeFAME-TS_课程设计论文_v8.4_提交完善版.docx)，完整入口、报告结论口径、固定实验来源与复核材料见 [`FINAL_SUBMISSION_V84.md`](FINAL_SUBMISSION_V84.md)。报告保留 v7 正文与附录 A—D，增补附录 E“后期拓展”；前期职责原样保留，并将后期拓展任务补入同一张三人分工表。
 
 仓库在 2027 年 1 月 2 日有两项后续交付更新：`3218151885-creator` 增加 v8.3 报告、拓展附件和统一索引；`team/main-eval-20260921` 随后整合报告交付并修正文件 SHA-256。本报告依据这两个更新重写摘要，分别列明固定 Ridge 与决策均值规则相对 Last 的成绩；结果对应固定 CSV，不涉及重新训练。后期拓展的固定来源为 `084922791fb53ab60a8cadc2bdb835e1a53b001d`。默认 `main` 中的旧课程说明不是本次交付入口。
 
@@ -12,7 +12,7 @@ SafeFAME-TS 研究文本信息在严格时点约束下能否为时间序列预�
 
 ## 正式提交版本
 
-SHY 分支本轮正式报告以 `paper/final/SafeFAME-TS_课程设计论文_v8.4_提交完善版.docx` 为准。Word 原生公式和正文结构保留；摘要和总结依据固定 CSV 复核，前期职责未改，后期拓展分工另列。报告、可浏览代码与结果、支撑材料固定来源集中列于根目录 `FINAL_SUBMISSION_V84.md`。
+SHY 分支本轮正式报告以 `paper/final/SafeFAME-TS_课程设计论文_v8.4_提交完善版.docx` 为准。Word 原生公式和正文结构保留；摘要和总结依据固定 CSV 复核；前期职责原样保留，后期拓展任务已补入同一张三人分工表。报告、可浏览代码与结果、支撑材料固定来源集中列于根目录 `FINAL_SUBMISSION_V84.md`。
 
 其他分支的历史报告与修改前备份继续保留。历史 `paper/build_report.py` 和 `paper/build_deliverables.py` 无法重建人工增强版，不应运行以覆盖正式版。默认 `main` 保持历史状态，教师和组员应以 SHY 的根目录统一入口定位本次交付。
 
