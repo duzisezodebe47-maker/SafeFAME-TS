@@ -4,7 +4,7 @@
 
 | 材料 | 入口与用途 |
 |---|---|
-| v8.4 唯一主报告 | [SafeFAME-TS_课程设计论文_v8.4_提交完善版.docx](paper/final/SafeFAME-TS_课程设计论文_v8.4_提交完善版.docx?raw=true)。SHA-256：`0E68290512801361F08C8015091CAF3514C8A1EAD1595FAD9A3959F940746705`。摘要、结论和分工表已依据固定实验结果修订；第一人称个人反思仍标明需成员本人核对。交给老师的 Word 文件应与此哈希一致。 |
+| v8.4 唯一主报告 | [SafeFAME-TS_课程设计论文_v8.4_提交完善版.docx](paper/final/SafeFAME-TS_课程设计论文_v8.4_提交完善版.docx?raw=true)。SHA-256：`277A5CF0B29439E90BD5C6E4D4288C3C87961797AC80451DB05F2BC8C9AEA2BD`。摘要、结论和分工表已依据固定实验结果修订；8.3已改为集体反思总结，删除草稿标记和逐人第一人称表述。交给老师的 Word 文件应与此哈希一致。 |
 | 后期拓展源代码与可浏览结果 | [SHY 分支后期拓展目录](https://github.com/duzisezodebe47-maker/SafeFAME-TS/tree/SHY/extensions/final_disagreement)。包含分析程序、独立核验程序、`results` 下的逐起点 CSV、分组表、保留率表、结果图和核验记录。内容按固定来源提交 `084922791fb53ab60a8cadc2bdb835e1a53b001d` 整理，计算结果未改写。 |
 | 原主体 v7 冻结复核包 | [固定历史提交中的原始 ZIP](https://github.com/duzisezodebe47-maker/SafeFAME-TS/blob/92369c128da19fcfa502f5c0df6627779ef1f512/paper/final/SafeFAME-TS_v7_提交配套材料.zip?raw=true)。保留历史包身份，仅复算原主体列明的指标；不替代拓展 CSV。 |
 | 后期拓展原始固定来源 | [固定代码提交 `0849227`](https://github.com/duzisezodebe47-maker/SafeFAME-TS/tree/084922791fb53ab60a8cadc2bdb835e1a53b001d/extensions/final_disagreement)，用于核对本分支浏览版代码与结果的版本来源。 |
@@ -19,4 +19,4 @@
 
 ## 分工说明
 
-报告保留三位成员原有前期职责，并将后期拓展的输入与阈值审计、分组误差诊断、分歧排序复核任务并入同一张分工表。个人反思是按既有职责与结果拟写的草稿，三位成员的本人核对记录尚未提供。
+报告保留三位成员原有前期职责，并将后期拓展的输入与阈值审计、分组误差诊断、分歧排序复核任务并入同一张分工表。8.3为不署名的集体反思总结，围绕行为验证与预测效果、评价指标、适用边界及后续验证要求展开。
